@@ -1,0 +1,26 @@
+[
+  {
+    "user_question": "¿Cuántos días de vacaciones tengo al año?",
+    "system_answer": "Los empleados a tiempo completo tienen 22 días hábiles de vacaciones anuales. Los primeros 6 meses son periodo de prueba y se acumulan 1,5 días por mes trabajado. Las vacaciones son acumulables hasta un máximo de 44 días. Los empleados a tiempo parcial tienen derecho proporcional según su jornada.",
+    "chunks_related": [
+      "¿Cuántos días de vacaciones tengo al año?\nLos empleados a tiempo completo tienen 22 días hábiles de vacaciones anuales. Los primeros 6 meses son periodo de prueba y se acumulan 1,5 días por mes trabajado. Las vacaciones son acumulables hasta un máximo de 44 días. Los empleados a tiempo parcial tienen derecho proporcional según su jornada.",
+      "¿Cómo solicito vacaciones?\nEntre en el portal HR > Mi solicitudes > Vacaciones. Seleccione fechas y motive brevemente si supera 5 días consecutivos. La solicitud debe hacerse con al menos 15 días de antelación. Su responsable directo debe aprobar en un plazo máximo de 3 días hábiles. Recibirá un email de confirmación cuando esté aprobada."
+    ]
+  },
+  {
+    "user_question": "¿Cómo solicito vacaciones?",
+    "system_answer": "Debe entrar en el portal HR, en la sección 'Mi solicitudes' > 'Vacaciones'. Seleccione las fechas y, si supera 5 días consecutivos, indique brevemente el motivo. La solicitud debe realizarse con al menos 15 días de antelación. Su responsable directo debe aprobar en un plazo máximo de 3 días hábiles. Recibirá un email de confirmación cuando la solicitud esté aprobada.",
+    "chunks_related": [
+      "¿Cómo solicito vacaciones?\nEntre en el portal HR > Mi solicitudes > Vacaciones. Seleccione fechas y motive brevemente si supera 5 días consecutivos. La solicitud debe hacerse con al menos 15 días de antelación. Su responsable directo debe aprobar en un plazo máximo de 3 días hábiles. Recibirá un email de confirmación cuando esté aprobada.",
+      "¿Cuántos días de vacaciones tengo al año?\nLos empleados a tiempo completo tienen 22 días hábiles de vacaciones anuales. Los primeros 6 meses son periodo de prueba y se acumulan 1,5 días por mes trabajado. Las vacaciones son acumulables hasta un máximo de 44 días."
+    ]
+  },
+  {
+    "user_question": "¿Cuándo se paga la nómina?",
+    "system_answer": "La nómina se abona el último día hábil de cada mes. Si ese día cae en festivo, se adelanta al día hábil anterior. Las nóminas se envían por email en PDF el mismo día del pago. Puede consultar recibos históricos en el portal HR > Nómina > Histórico.",
+    "chunks_related": [
+      "¿Cuándo se paga la nómina?\nLa nómina se abona el último día hábil de cada mes. Si ese día cae en festivo, se adelanta al día hábil anterior. Las nóminas se envían por email en PDF el mismo día del pago. Puede consultar recibos históricos en el portal HR > Nómina > Histórico.",
+      "¿Qué beneficios incluye mi contrato?\nAdemás del salario base: seguro médico para el empleado y familia directa (cónyuge e hijos menores de 25 años), plan de pensiones con aportación empresa del 5%, vales de restaurante o equivalente, y formación continua con presupuesto anual de 1.200 euros por empleado."
+    ]
+  }
+]

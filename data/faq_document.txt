@@ -1,0 +1,111 @@
+FAQ INTERNO — SISTEMA HR SAAS Y SOPORTE AL CLIENTE
+
+Este documento recopila las preguntas frecuentes sobre políticas, funcionalidades y procedimientos del sistema de Recursos Humanos y soporte al cliente. Consulte esta guía antes de contactar a soporte.
+
+================================================================================
+1. ACCESO Y CUENTAS
+================================================================================
+
+¿Cómo obtengo mis credenciales de acceso al portal?
+Al incorporarte, Recursos Humanos te envía un correo con un enlace de activación válido 72 horas. Si no lo recibiste, revisa la carpeta de spam o solicita reenvío a hr@empresa.com. El primer acceso requiere cambiar la contraseña. Las contraseñas deben tener al menos 12 caracteres, una mayúscula, un número y un símbolo.
+
+¿Qué hago si olvidé mi contraseña?
+En la pantalla de login, pulse "¿Olvidaste tu contraseña?" e ingrese el correo corporativo. Recibirá un enlace de restablecimiento válido por 1 hora. Si el enlace expira, repita el proceso. Tras 5 intentos fallidos la cuenta se bloquea 30 minutos; contacte a soporte para desbloqueo inmediato.
+
+¿Puedo usar el portal desde mi móvil?
+Sí. El portal es responsive y puede usarse desde navegadores en iOS y Android. Para acceso más rápido, existe una app nativa (HR App) disponible en App Store y Google Play. La app permite consultar nómina, solicitar vacaciones y ver el organigrama sin necesidad del navegador.
+
+================================================================================
+2. VACACIONES Y AUSENCIAS
+================================================================================
+
+¿Cuántos días de vacaciones tengo al año?
+Los empleados a tiempo completo tienen 22 días hábiles de vacaciones anuales. Los primeros 6 meses son periodo de prueba y se acumulan 1,5 días por mes trabajado. Las vacaciones son acumulables hasta un máximo de 44 días. Los empleados a tiempo parcial tienen derecho proporcional según su jornada.
+
+¿Cómo solicito vacaciones?
+Entre en el portal HR > Mi solicitudes > Vacaciones. Seleccione fechas y motive brevemente si supera 5 días consecutivos. La solicitud debe hacerse con al menos 15 días de antelación. Su responsable directo debe aprobar en un plazo máximo de 3 días hábiles. Recibirá un email de confirmación cuando esté aprobada.
+
+¿Qué es el periodo de vacaciones colectivas?
+La empresa cierra del 23 de diciembre al 2 de enero (vacaciones colectivas). Esos días no se descuentan de tu saldo personal. Si debes trabajar en ese periodo por necesidad del servicio, se te compensará con días libres o pago según política interna.
+
+¿Puedo compensar los días no usados por dinero?
+Sí. Los días de vacaciones no disfrutados al cierre del año pueden compensarse económicamente al 75% del valor del salario diario base. La solicitud de compensación debe hacerse antes del 15 de noviembre. No es posible compensar más del 50% del saldo anual.
+
+================================================================================
+3. NÓMINA Y BENEFICIOS
+================================================================================
+
+¿Cuándo se paga la nómina?
+La nómina se abona el último día hábil de cada mes. Si ese día cae en festivo, se adelanta al día hábil anterior. Las nóminas se envían por email en PDF el mismo día del pago. Puede consultar recibos históricos en el portal HR > Nómina > Histórico.
+
+¿Qué beneficios incluye mi contrato?
+Además del salario base: seguro médico para el empleado y familia directa (cónyuge e hijos menores de 25 años), plan de pensiones con aportación empresa del 5%, vales de restaurante o equivalente, y formación continua con presupuesto anual de 1.200 euros por empleado. Los detalles por categoría figuran en el anexo de beneficios.
+
+¿Cómo solicito el reembolso de gastos?
+Suba los justificantes en HR > Gastos > Nueva solicitud. Formatos aceptados: PDF o imagen. Límite por factura: 300 euros sin aprobación previa; por encima requiere aprobación de su manager. El reembolso se ingresa en la nómina del mes siguiente si la solicitud está aprobada antes del día 20.
+
+================================================================================
+4. BAJAS Y PERMISOS
+================================================================================
+
+¿Cómo comunico una baja por enfermedad?
+El primer día de baja debe notificarse a su manager y a hr@empresa.com antes de las 10:00. A partir del día 4 (incluido) es obligatorio presentar parte de baja del médico. Los partes de confirmación y alta deben subirse al portal en HR > Ausencias > Bajas. No enviar documentos por email salvo indicación de RRHH.
+
+¿Qué permisos retribuidos tengo?
+Tiene 2 días de permiso retribuido por asuntos propios al año, 3 días por matrimonio, 1 día por mudanza, y 4 horas por revisión médica anual. Para nacimiento o adopción consulte la política de permisos parentales. Los permisos se solicitan en el portal con al menos 48 horas de antelación cuando sea posible.
+
+¿Cuál es la política de teletrabajo?
+El modelo es híbrido: 2 días en oficina y 3 en remoto por defecto. Los días en oficina se acuerdan con su equipo. Para teletrabajar debe tener espacio adecuado y conexión estable. La empresa puede proporcionar silla ergonómica y monitor bajo solicitud. El teletrabajo 100% requiere aprobación de su director y RRHH.
+
+================================================================================
+5. FORMACIÓN Y DESARROLLO
+================================================================================
+
+¿Cómo accedo al catálogo de formación?
+En el portal HR > Formación > Catálogo encontrará cursos internos y externos. Los internos son gratuitos; los externos consumen su presupuesto anual (1.200 euros). Para inscribirse en un curso externo necesita la aprobación de su manager. Las solicitudes se gestionan en menos de 5 días hábiles.
+
+¿Hay horario protegido para formación?
+Sí. Los viernes de 15:00 a 17:00 son "Learning Hours": no se programan reuniones y puede dedicar ese tiempo a formación, lectura técnica o certificaciones. Debe registrar en el portal las horas dedicadas para que se contabilicen en su desarrollo anual.
+
+¿Qué es el programa de mentoría?
+Cada nuevo empleado tiene asignado un mentor durante los primeros 6 meses. El mentor ayuda con la integración, resuelve dudas sobre procesos y hace seguimiento de objetivos. Las sesiones son quincenales. Si no tiene asignado mentor, contacte a desarrollo@empresa.com.
+
+================================================================================
+6. EVALUACIÓN Y CARRERA
+================================================================================
+
+¿Con qué frecuencia se hace la evaluación de desempeño?
+Hay dos ciclos anuales: uno a mitad de año (junio) y otro a final (diciembre). Incluye autoevaluación, evaluación de su manager y feedback de pares si aplica. Los resultados se usan para revisión salarial, promociones y planes de desarrollo. Las fechas exactas se comunican por email y en el portal.
+
+¿Cómo funciona la promoción interna?
+Las vacantes internas se publican en el portal HR > Oportunidades. Puede postularse si lleva al menos 12 meses en su puesto actual (6 si es cambio lateral). El proceso suele incluir entrevista con el equipo de destino y validación de su manager actual. RRHH le informará del resultado en un plazo de 15 días hábiles.
+
+================================================================================
+7. INCIDENTES Y SOPORTE TÉCNICO
+================================================================================
+
+¿A quién contacto si tengo un problema técnico con el portal?
+Para fallos de acceso, errores en pantalla o lentitud: abra un ticket en support.empresa.com o envíe un email a soporte@empresa.com. Incluya descripción del error, navegador, captura de pantalla si es posible y su identificador de empleado. El tiempo de respuesta estándar es de 4 horas hábiles en días laborables.
+
+¿Qué hago si no puedo entrar al sistema?
+Compruebe que su contraseña no haya expirado (cambio obligatorio cada 90 días). Si está bloqueado, use "Desbloquear cuenta" en la pantalla de login o contacte a soporte. Para problemas de VPN o red corporativa, contacte a IT en it-support@empresa.com.
+
+¿Hay horario de soporte?
+Soporte técnico: Lunes a Viernes de 8:00 a 18:00 (zona horaria de la sede). Fuera de ese horario solo se atienden incidencias críticas (caída total del sistema). Para consultas de RRHH (vacaciones, nómina, políticas), el email hr@empresa.com se responde en 24 horas hábiles.
+
+================================================================================
+8. POLÍTICAS GENERALES
+================================================================================
+
+¿Dónde consulto el código de conducta y políticas?
+Todas las políticas están en el portal HR > Documentación > Políticas. Ahí encontrará el código de conducta, política de confidencialidad, uso de dispositivos y teletrabajo. Es obligatorio confirmar lectura de las políticas actualizadas una vez al año desde el portal.
+
+¿Cómo reporto una incidencia ética o de cumplimiento?
+Puede usar el canal de denuncias anónimas en ethics.empresa.com o escribir a compliance@empresa.com. Las denuncias son tratadas de forma confidencial. No se toleran represalias contra quien reporte de buena fe. Recibirá acuse de recibo en 48 horas.
+
+¿Cuál es la política de baja voluntaria?
+Debe comunicar por escrito a su manager y a RRHH con un preaviso mínimo de 15 días (hasta 1 mes según categoría). En la última semana se programa la entrega de material y la entrevista de salida. El finiquito y certificado de empresa se entregan en el último día laborable. Las vacaciones no disfrutadas se abonan en el finiquito.
+
+================================================================================
+FIN DEL DOCUMENTO — Última actualización: consultar fecha en el portal.
+================================================================================
